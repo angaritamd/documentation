@@ -1,0 +1,59 @@
+---
+title: "Invitar pacientes"
+description: "Cómo generar y enviar links de invitación a tus pacientes"
+---
+
+## Antes de invitar
+
+<Warning>
+  Solo invita a personas que **ya atendiste presencialmente** en tu consultorio. SaludChat es un canal de seguimiento posterior a una cita real — no una forma de conseguir pacientes nuevos. Ver [Teleorientación vs. Telemedicina](/conceptos/teleorientacion-vs-telemedicina).
+</Warning>
+
+## Cómo generar una invitación
+
+<Steps>
+  <Step title="Ve a la sección Pacientes">
+    Desde tu dashboard, entra a `/dashboard/patients`.
+
+    ![Lista de pacientes en el dashboard](/images/placeholder-patients-list.png)
+  </Step>
+  <Step title="Haz clic en '+ Nueva Invitación'">
+    Se genera automáticamente un link único de invitación asociado solo a ese paciente.
+
+    ![Modal de nueva invitación](/images/placeholder-new-invite-modal.png)
+  </Step>
+  <Step title="Envía el link por WhatsApp">
+    El modal te da un botón para enviar el link directamente por WhatsApp, o puedes copiarlo y pegarlo tú mismo en tu conversación con el paciente.
+  </Step>
+  <Step title="Espera el registro">
+    El paciente abre el link, completa un formulario corto (nombre \+ número de WhatsApp) y acepta los términos. Tú recibes una notificación cuando esto pase — ver [Aprobar pacientes](/medicos/aprobar-pacientes).
+  </Step>
+</Steps>
+
+## Qué ve el paciente al abrir el link
+
+El paciente abre el link en el navegador de su celular (no necesita instalar nada) y ve un formulario simple:
+
+![Formulario de registro del paciente](/images/placeholder-patient-registration-form.png)
+
+- Nombre completo
+- Número de WhatsApp
+- Aceptación de [Términos y Condiciones](https://saludchat.co/terminos)
+
+Al completar el registro, ve una pantalla de confirmación: _"Registro exitoso, el Dr._ {nombre} _te contactará pronto."_
+
+## Preguntas frecuentes
+
+<AccordionGroup>
+  <Accordion title="¿El link de invitación caduca?">
+    El link es único por paciente y permanece activo hasta que se complete el registro. Si necesitas invalidar una invitación sin usar, puedes eliminarla desde el dashboard.
+  </Accordion>
+
+  <Accordion title="¿Puedo invitar al mismo paciente dos veces?">
+    Cada invitación genera un token único. Si el paciente ya está registrado y activo, no necesitas volver a invitarlo — simplemente puede escribirte por WhatsApp cuando lo necesite.
+  </Accordion>
+
+  <Accordion title="¿Qué pasa si el paciente no completa el registro?">
+    La invitación queda pendiente indefinidamente hasta que el paciente la complete o tú decidas eliminarla desde tu panel de pacientes.
+  </Accordion>
+</AccordionGroup>

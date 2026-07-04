@@ -1,0 +1,69 @@
+---
+title: "Cobros y pagos"
+description: "Cómo configurar tu mensaje de pago y confirmar cuando recibes el dinero"
+---
+
+## SaludChat no procesa tus pagos
+
+<Info>
+  SaludChat nunca intermedia el dinero entre tú y tu paciente. Tú defines tu tarifa, la cobras directamente por el medio que prefieras (Nequi, transferencia bancaria, etc.) y confirmas manualmente cuando el pago llega.
+</Info>
+
+Lo único que pagas a SaludChat es tu suscripción mensual de la plataforma — ver [Planes](https://saludchat.co/#planes).
+
+## Configura tu mensaje de pago
+
+<Steps>
+  <Step title="Ve a tu perfil">
+    Entra a `/dashboard/profile` en tu panel.
+  </Step>
+  <Step title="Define tu mensaje de pago">
+    Escribe el mensaje que tus pacientes recibirán con las instrucciones para pagarte. Por ejemplo:
+
+    > "Por favor realiza el pago de \$50.000 COP a mi Nequi 321-XXX-XXXX y envíame el comprobante por este mismo chat."
+
+    ![Configuración del mensaje de pago](/images/placeholder-payment-message-config.png)
+  </Step>
+  <Step title="Guarda los cambios">
+    Este mensaje se enviará automáticamente a cada paciente que apruebes.
+  </Step>
+</Steps>
+
+## Cómo funciona el flujo de pago
+
+<Steps>
+  <Step title="Apruebas al paciente">
+    Ver [Aprobar pacientes](/medicos/aprobar-pacientes).
+  </Step>
+  <Step title="El paciente recibe tu mensaje de pago automáticamente">
+    Con tus instrucciones específicas de cómo pagarte.
+  </Step>
+  <Step title="El paciente envía el comprobante por WhatsApp">
+    Al enviar una imagen del comprobante, recibes una notificación con botones de confirmación.
+
+    ![Notificación de comprobante de pago](/images/placeholder-payment-proof-notification.png)
+  </Step>
+  <Step title="Confirmas la recepción del pago">
+    Al confirmar, el paciente pasa a estado **activo** y su ventana de atención se abre por el número de días que configuraste.
+  </Step>
+</Steps>
+
+## Alertas de pago pendiente
+
+Si un paciente queda más de 24 horas sin confirmar su pago, recibirás una alerta automática para hacerle seguimiento.
+
+## Preguntas frecuentes
+
+<AccordionGroup>
+  <Accordion title="¿Puedo cambiar mi mensaje de pago después?">
+    Sí, puedes actualizarlo en cualquier momento desde tu perfil. Los cambios aplican a partir de la próxima aprobación, no retroactivamente.
+  </Accordion>
+
+  <Accordion title="¿Qué pasa si el paciente no me paga?">
+    El paciente permanece en estado "esperando pago" indefinidamente. No se activa su ventana de atención hasta que confirmes el pago.
+  </Accordion>
+
+  <Accordion title="¿SaludChat cobra comisión sobre lo que me pagan mis pacientes?">
+    No. Tu tarifa es 100% tuya. SaludChat solo cobra tu suscripción mensual fija de la plataforma.
+  </Accordion>
+</AccordionGroup>

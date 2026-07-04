@@ -31,7 +31,47 @@
           "icon": "newspaper"
         }
       ]
-    }
+    },
+    "groups": [
+      {
+        "group": "Inicio",
+        "pages": [
+          "index"
+        ]
+      },
+      {
+        "group": "Conceptos",
+        "pages": [
+          "conceptos/teleorientacion-vs-telemedicina"
+        ]
+      },
+      {
+        "group": "Guía del Médico",
+        "pages": [
+          "medicos/introduccion",
+          "medicos/invitar-pacientes",
+          "medicos/aprobar-pacientes",
+          "medicos/cobros-pagos",
+          "medicos/dar-consultas",
+          "medicos/dashboard-stats",
+          "medicos/historial-ia"
+        ]
+      },
+      {
+        "group": "Guía del Paciente",
+        "pages": [
+          "pacientes/introduccion",
+          "pacientes/como-pagar",
+          "pacientes/entrar-a-consulta"
+        ]
+      },
+      {
+        "group": "Ayuda",
+        "pages": [
+          "faq"
+        ]
+      }
+    ]
   },
   "logo": {
     "light": "/logo/light.svg",
